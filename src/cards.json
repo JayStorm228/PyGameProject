@@ -1,0 +1,30 @@
+{
+  "strike": {
+    "id": "strike", "name": "Strike", "type": "Attack", "cost_ap": 2, "cost_mp": 0, "base_value": 10,
+    "scaling": {"strength": 1.5}, "upgrade_bonus": {"base_value": 4, "scaling": {"strength": 0.3}}
+  },
+  "fireball": {
+    "id": "fireball", "name": "Fireball", "type": "Attack", "cost_ap": 2, "cost_mp": 5, "base_value": 15,
+    "scaling": {"intelligence": 2.0}, "upgrade_bonus": {"base_value": 5, "scaling": {"intelligence": 0.4}}
+  },
+  "guard": {
+    "id": "guard", "name": "Guard", "type": "Defense", "cost_ap": 1, "cost_mp": 0, "base_value": 8,
+    "scaling": {"agility": 1.0, "strength": 0.5}, "upgrade_bonus": {"base_value": 3, "scaling": {"agility": 0.2}}
+  },
+  "poison_sting": {
+    "id": "poison_sting", "name": "Poison Sting", "type": "Attack", "cost_ap": 1, "cost_mp": 0, "base_value": 6,
+    "scaling": {"agility": 1.2}, "upgrade_bonus": {"base_value": 3, "scaling": {"agility": 0.2}}
+  },
+  "divine_shield": {
+    "id": "divine_shield", "name": "Divine Shield", "type": "Defense", "cost_ap": 2, "cost_mp": 2, "base_value": 12,
+    "scaling": {"wisdom": 1.6}, "upgrade_bonus": {"base_value": 4, "scaling": {"wisdom": 0.3}}
+  },
+  "arcane_missiles": {
+    "id": "arcane_missiles", "name": "Arcane Missiles", "type": "Attack", "cost_ap": 1, "cost_mp": 3, "base_value": 11,
+    "scaling": {"intelligence": 1.7}, "upgrade_bonus": {"base_value": 3, "scaling": {"intelligence": 0.3}}
+  },
+  "cleave": {
+    "id": "cleave", "name": "Cleave", "type": "Attack", "cost_ap": 3, "cost_mp": 0, "base_value": 18,
+    "scaling": {"strength": 1.8}, "upgrade_bonus": {"base_value": 6, "scaling": {"strength": 0.4}}
+  }
+}

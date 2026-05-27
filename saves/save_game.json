@@ -1,0 +1,28 @@
+{
+    "tower_level": 2,
+    "player": {
+        "name": "Player",
+        "hp": 131,
+        "mp": 75,
+        "stats": {
+            "strength": 15,
+            "agility": 8,
+            "intelligence": 6,
+            "wisdom": 11
+        }
+    },
+    "deck": [
+        {
+            "id": "strike",
+            "level": 1
+        },
+        {
+            "id": "guard",
+            "level": 1
+        },
+        {
+            "id": "cleave",
+            "level": 1
+        }
+    ]
+}

@@ -1,0 +1,95 @@
+{
+  "health_potion": {
+    "id": "health_potion",
+    "name": "Health Potion",
+    "type": "consumable",
+    "description": "Восстанавливает 25 единиц здоровья.",
+    "effect": "heal_hp",
+    "value": 25
+  },
+  "mana_potion": {
+    "id": "mana_potion",
+    "name": "Mana Potion",
+    "type": "consumable",
+    "description": "Восстанавливает 15 единиц маны.",
+    "effect": "heal_mp",
+    "value": 15
+  },
+  "elixir_of_life": {
+    "id": "elixir_of_life",
+    "name": "Elixir of Life",
+    "type": "consumable",
+    "description": "Мощный эликсир. Восстанавливает 60 HP и 30 MP.",
+    "effect": "heal_both",
+    "value": 60
+  },
+  "iron_sword": {
+    "id": "iron_sword",
+    "name": "Iron Sword",
+    "type": "weapon",
+    "description": "Тяжелый железный меч. Сила +3.",
+    "modifiers": {
+      "strength": 3
+    }
+  },
+  "steel_dagger": {
+    "id": "steel_dagger",
+    "name": "Steel Dagger",
+    "type": "weapon",
+    "description": "Легкий стальной кинжал. Ловкость +3.",
+    "modifiers": {
+      "agility": 3
+    }
+  },
+  "wizard_staff": {
+    "id": "wizard_staff",
+    "name": "Wizard Staff",
+    "type": "weapon",
+    "description": "Посох чародея. Интеллект +4.",
+    "modifiers": {
+      "intelligence": 4
+    }
+  },
+  "sacred_mace": {
+    "id": "sacred_mace",
+    "name": "Sacred Mace",
+    "type": "weapon",
+    "description": "Освященная булава. Мудрость +3, Сила +1.",
+    "modifiers": {
+      "wisdom": 3,
+      "strength": 1
+    }
+  },
+  "leather_armor": {
+    "id": "leather_armor",
+    "name": "Leather Armor",
+    "type": "armor",
+    "description": "Кожаный доспех. Ловкость +2, Броня +5.",
+    "modifiers": {
+      "agility": 2,
+      "armor": 5
+    }
+  },
+  "steel_breastplate": {
+    "id": "steel_breastplate",
+    "name": "Steel Breastplate",
+    "type": "armor",
+    "description": "Стальной нагрудник. Сила +2, Броня +10, Ловкость -1.",
+    "modifiers": {
+      "strength": 2,
+      "armor": 10,
+      "agility": -1
+    }
+  },
+  "mage_robe": {
+    "id": "mage_robe",
+    "name": "Mage Robe",
+    "type": "armor",
+    "description": "Мантия мага. Интеллект +3, Мудрость +2, Броня +2.",
+    "modifiers": {
+      "intelligence": 3,
+      "wisdom": 2,
+      "armor": 2
+    }
+  }
+}
